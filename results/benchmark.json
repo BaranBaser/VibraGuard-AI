@@ -1,0 +1,15 @@
+{
+  "macro_f1": 1.0,
+  "accuracy": 1.0,
+  "recall_healthy": 1.0,
+  "recall_inner_race": 1.0,
+  "recall_ball": 1.0,
+  "recall_outer_race": 1.0,
+  "min_class_recall": 1.0,
+  "inference_latency_ms": 4.26,
+  "throughput_hz": 235.0,
+  "max_parseval_error": 0.0,
+  "max_dwt_energy_error_pct": 0.0,
+  "sram_kb": 12.8,
+  "tests_passed": 12
+}
